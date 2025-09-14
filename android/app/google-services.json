@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "948607476377",
+    "project_id": "eziaga",
+    "storage_bucket": "eziaga.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:948607476377:android:a4c8fff13cb1b1b10e8e08",
+        "android_client_info": {
+          "package_name": "com.freminatos.qexero"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBSdSYv631vQxWxu8GTIgBQfOmJd2zylQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
